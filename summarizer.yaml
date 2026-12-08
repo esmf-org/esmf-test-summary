@@ -14,6 +14,7 @@ include:
 
 exclude:
   artifact_hash:
+  - 8bc24f23f53faa26cea4f89a1668033a00e265c7
   - e1d490494df1e15be9fd3ae1f30ec136326500aa
   - daabd632eca811cb3a65532d1ce94785574a3b28
   - 87a83c5e1eebd2f340d11fc9bddc15d85bb3fa8c
